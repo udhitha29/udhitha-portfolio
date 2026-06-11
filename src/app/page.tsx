@@ -5,7 +5,7 @@ export default function Home() {
       {/* Hero */}
       <section className="flex min-h-screen flex-col items-center justify-center px-6 text-center">
         <p className="mb-4 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-4 py-2 text-sm text-cyan-400">
-          B.Tech CSE • CGPA 9.06 • JEE Advanced AIR 4868
+          B.Tech CSE • CGPA 9.06 • JEE Advanced AIR EWS 4868
         </p>
 
         <h1 className="bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 bg-clip-text text-7xl font-extrabold text-transparent md:text-8xl">
@@ -58,7 +58,7 @@ export default function Home() {
           </div>
 
           <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-6">
-            <h3 className="text-3xl font-bold text-cyan-400">4868</h3>
+            <h3 className="text-3xl font-bold text-cyan-400">4868(ews)</h3>
             <p className="mt-2 text-slate-400">JEE Advanced Rank</p>
           </div>
 
@@ -114,7 +114,12 @@ export default function Home() {
                 Node.js, REST APIs, Docker
               </p>
             </div>
-
+<div className="rounded-2xl border border-slate-800 p-6">
+  <h3 className="font-semibold">AI & ML</h3>
+  <p className="mt-3 text-slate-400">
+    Generative AI, Multi-Agent Systems, Prompt Engineering, NLP
+  </p>
+</div>
             <div className="rounded-2xl border border-slate-800 p-6">
               <h3 className="font-semibold">Tools</h3>
               <p className="mt-3 text-slate-400">
@@ -133,7 +138,33 @@ export default function Home() {
           </h2>
 
           <div className="grid gap-6 md:grid-cols-2">
+            <div className="rounded-2xl border border-slate-800 p-6">
+  <h3 className="text-2xl font-semibold">
+    🤖 Multi-Agent AI Software Engineer Simulator
+  </h3>
 
+  <p className="mt-4 text-slate-400">
+    Multi-Agent AI system that simulates a software engineering team
+    to generate requirements, architecture, database schemas, code,
+    reviews, and test cases automatically.
+  </p>
+
+  <ul className="mt-4 list-disc pl-5 text-slate-400">
+    <li>React.js + FastAPI</li>
+    <li>Multi-Agent AI Workflow</li>
+    <li>Code & Test Generation</li>
+    <li>PDF & JSON Export</li>
+  </ul>
+
+  <a
+    href="https://github.com/udhitha29/ai-software-simulator"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="mt-4 inline-block text-cyan-400 hover:underline"
+  >
+    View Project →
+  </a>
+</div>
             <div className="rounded-2xl border border-slate-800 p-6">
               <h3 className="text-2xl font-semibold">
                 Smart Farmer Advisory System
@@ -150,6 +181,14 @@ export default function Home() {
                 <li>Weather-based advisory</li>
                 <li>Government scheme integration</li>
               </ul>
+              <a
+  href="https://github.com/udhitha29/Smart-Farmer-Advisory-System-"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="mt-4 inline-block text-cyan-400 hover:underline"
+>
+  View Project →
+</a>
             </div>
 
             <div className="rounded-2xl border border-slate-800 p-6">
@@ -161,6 +200,14 @@ export default function Home() {
                 Personalized content recommendation system using
                 TF-IDF, cosine similarity and Streamlit.
               </p>
+              <a
+  href="https://github.com/udhitha29/recommendation-system"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="mt-4 inline-block text-cyan-400 hover:underline"
+>
+  View Project →
+</a>
             </div>
 
             <div className="rounded-2xl border border-slate-800 p-6">
@@ -172,6 +219,14 @@ export default function Home() {
                 Machine learning model using Logistic Regression
                 for customer retention analysis.
               </p>
+              <a
+  href="https://github.com/udhitha29/customer-churn-prediction"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="mt-4 inline-block text-cyan-400 hover:underline"
+>
+  View Project →
+</a>
             </div>
 
             <div className="rounded-2xl border border-slate-800 p-6">
@@ -183,6 +238,14 @@ export default function Home() {
                 Android application for emergency SIM and bank
                 account freeze requests.
               </p>
+              <a
+  href="https://github.com/udhitha29/WaffleStore"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="mt-4 inline-block text-cyan-400 hover:underline"
+>
+  View Project →
+</a>
             </div>
 
           </div>
@@ -228,6 +291,17 @@ export default function Home() {
                 industry experts.
               </p>
             </div>
+            <div className="rounded-2xl border border-slate-800 p-6">
+  <h3 className="text-2xl font-semibold">
+    Intern – OneBill Software
+  </h3>
+
+  <p className="text-slate-400">
+    june 1- 2026 - Present
+  </p>
+
+
+</div>
 
           </div>
         </div>
